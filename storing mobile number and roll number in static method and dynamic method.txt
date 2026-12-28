@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    char rollno[] = {"26g05a0511"};
+    printf("%s\n", rollno);
+
+    long long mobile[] = {7702951287};
+    printf("%lld\n", mobile[0]);
+
+    return 0;
+}
+
+
+#include <stdio.h>
+int main(){
+char rollno[11];
+long long phone [10];
+printf("ENTER the rollno:");
+
+scanf("%s", &rollno);
+
+printf("ENTER THE phone number:");
+scanf("%lld",&phone[0] );
+return 0;
+}
